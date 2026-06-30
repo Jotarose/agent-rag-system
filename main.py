@@ -58,7 +58,7 @@ def main():
                 case "/salir" | "/quit":
                     print("\nRag System: Saliendo del sistema RAG. ¡Hasta pronto!")
                     break
-                case "/help":
+                case "/ayuda":
                     chatbot.show_menu()
                     continue
                 case _:

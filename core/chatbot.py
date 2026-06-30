@@ -62,6 +62,7 @@ class Chatbot:
             model=llm,
             tools=[buscar_info_empresa],
             checkpointer=self.memory,
+            system_prompt=self.system_prompt,
         )
         return agent  # Reemplaza con la creación de tu agente
 
